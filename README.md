@@ -39,7 +39,7 @@ The goal is to build a practical understanding of when and how to apply each tec
 | **Caravan** | ISLP library | Insurance company dataset — 5,822 customer records with 85 demographic features, predicting caravan policy purchase |
 | **Austin Houses** | External CSV | Austin, TX real estate listings with price, square footage, bedrooms, bathrooms, and geolocation |
 
-> **Note:** Boston, Weekly, and Caravan are loaded directly via the `ISLP` Python library. Only `austinhouses.csv` needs to be placed in the `data/` directory.
+> **Note:** Boston, Weekly, and Caravan are loaded directly via the `ISLP` Python library. Only `austinhouses.csv` needs to be placed in the `Data/` directory.
 
 ---
 
@@ -125,13 +125,13 @@ venv\Scripts\activate      # Windows
 ### 3. Install dependencies
 
 ```bash
-pip install -r requirements.txt
+pip install -r Requirements.txt
 ```
 
 ### 4. Launch Jupyter
 
 ```bash
-jupyter notebook notebooks/ML_Assignment.ipynb
+jupyter notebook Notebooks/ML_Code.ipynb
 ```
 
 ---
@@ -143,18 +143,13 @@ ISLP-Statistical-Learning-Labs/
 │
 ├── README.md
 ├── LICENSE
-├── .gitignore
-├── requirements.txt
+├── Requirements.txt
 │
-├── notebooks/
-│   └── ML_Assignment.ipynb
+├── Data/
+│   └── austinhouses.csv
 │
-├── data/
-│   ├── austinhouses.csv
-│   └── README.md
-│
-└── images/
-    └── Q6b.jpeg
+└── Notebooks/
+    └── ML_Code.ipynb
 ```
 
 ---
